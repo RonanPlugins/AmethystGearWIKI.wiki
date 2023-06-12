@@ -1,16 +1,13 @@
 * [Home](Home)
 ***
 ## File Configurations ##
-   * [Config](Config)
-   * [Economy](Economy)
-   * [Effects](Effects)
-   * [Signs](Signs)
-   * [Placeholders](Placeholders)
+   * [Loot](Loot)
+
 ***
 ## Resources ##
-   * [Permissions](Permissions)
-   * [All Files](https://github.com/SuperRonanCraft/BetterRTP/tree/master/src/main/resources)
+   * Permissions (Coming Soon)
+
 ***
 ### Other
-   * [API](API)
-   * [BetterRTP-Addons](BetterRTP-Addons)
+   * API (Coming SOon)
+   * Expansion Packs (Coming Soon)
