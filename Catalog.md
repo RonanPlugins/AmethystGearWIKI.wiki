@@ -7,9 +7,9 @@ This catalog.yml file is the core of the plugin! Allowing for creation of all th
 |Node|Required|Type|
 |---|---|---|
 |Name|True|String|
-|Tier|True|GEAR_TIER*|
+|Tier|True|[GEAR_TIER](GearData#gear_tier)|
 |Lore|False|String List|
-|Element|True|ELEMENT_TYPE|
+|Element|True|[ELEMENT_TYPE](GearDara#element_type)|
 |ModelData|False|Integer|
 
 Example
@@ -21,6 +21,7 @@ Example
     - '&7The razor sharp weapon'
     - '&7from the mythical tales'
     Element: fire
+    ModelData: 143 #CustomModelData for your custom texture packs!
 ```
 
 # Gear Types
