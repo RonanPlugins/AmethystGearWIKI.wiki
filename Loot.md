@@ -66,10 +66,21 @@ Here players will have a 75% chance of getting a Silver tiered item, and a 25% c
 - <chance>:COINS:<AMT> | Coins with set amount
 - <chance>:COINS:<MIN>:<MAX> | Coins with random amount
 ```
+
+### Geodes and Geode Fragments
+
+|Argument| 1st Value Type |  
+|---|---|  
+| Any | Positive Integer |  
+| FRAGMENT_TYPE/GEODE_TYPE | Amount |  
+
+#### Example
+```yaml
 - <chance>:GEODE_FRAGMENTS:ANY:<AMOUNT> | Random fragment with set amount
 - <chance>:GEODE_FRAGMENTS:<FRAGMENT_TYPE>:<AMOUNT> | Fragment with set amount
 - <chance>:GEODE:ANY | Create any type of geode
 - <chance>:GEODE:<GEODE_TYPE> | Create a specific geode
+```
 - <chance>:TRACKER:ANY | Create any tracker
 - <chance>:TRACKER:<TRACKER_TYPE> | Create specific tracker
 - <chance>:LAYOUT:ANY | Create any layout
