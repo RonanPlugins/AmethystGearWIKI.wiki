@@ -6,10 +6,10 @@ Loot formatting is as follows `<chance/weight>:<loot_type>[:<value>]`
 ### Gear
 |Argument| 1st Value Type | 2nd Value Type |  
 |---|---|---|
-| Tier | GEAR_TIER* |  
-| Type| GEAR_TYPE* |  
-| TierAndType | GEAR_TIER* | GEAR_TYPE* |
-| Catalog | CATALOG_ID |
+| Tier | [GEAR_TIER](GearData#gear_tier) |  
+| Type| [GEAR_TYPE](GearData#gear_type) |  
+| TierAndType | [GEAR_TIER](GearData#gear_tier) | [GEAR_TYPE](GearData#gear_type) |
+| Catalog | [CATALOG_ID](GearData#catalog_id)|
 
 #### Example
 ```yaml
