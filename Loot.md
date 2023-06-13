@@ -1,6 +1,24 @@
 ## Format
 Loot formatting is as follows `<chance/weight>:<loot_type>[:<value>]`
 
+Example out of 100 weight
+---
+```yaml
+60:GEAR:TIER:BRONZE
+20:GEAR:TIER:SILVER
+15:GEAR:TIER:GOLD
+5:GEAR:TIER:PLATINUM
+```
+In this example, players will have a 60% chance to get a Bronze tiered item from the Catalog, 20% for Silver, 15% for Gold and 5% for Platinum
+
+Example out of 20 weight
+---
+```yaml
+5:GEAR:TIER:BRONZE
+15:GEAR:TIER:SILVER
+```
+Here players will have a 75% chance of getting a Silver tiered item, and a 25% chance for Bronze
+
 ## Loot Types
 
 ### Gear
