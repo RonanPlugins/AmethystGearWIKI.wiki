@@ -7,9 +7,9 @@ This wiki will help how to set up AmethystGear and the premium Expansion packs!
  
 
 ## Resources ##
-   * Permissions (Coming Soon)
+   * [Permissions](Permissions)
    * [Gear Data](GearData): View what GEAR_TYPE, GEAR_TIER and other attributes do!
 
 ## Other
-   * API (Coming Soon): Learn how to use the internal API that AmethystGear supplies
+   * [API](API): Learn how to use the internal API that AmethystGear supplies
    * Expansions (Coming Soon): View the expansion packs that add more functionality to AmethystGear!
