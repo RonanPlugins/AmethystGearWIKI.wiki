@@ -8,6 +8,7 @@ This wiki will help how to set up AmethystGear and the premium Expansion packs!
 
 ## Resources ##
    * Permissions (Coming Soon)
+   * [Gear Data](GearData)
 
 ## Other
    * API (Coming Soon): Learn how to use the internal API that AmethystGear supplies
