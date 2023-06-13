@@ -7,7 +7,7 @@ This wiki will help how to set up AmethystGear and the premium Expansion packs!
  
 
 ## Resources ##
-   * [Permissions](Permissions)
+   * [Permissions](Permissions): View all the permissions players need
    * [Gear Data](GearData): View what GEAR_TYPE, GEAR_TIER and other attributes do!
 
 ## Other
