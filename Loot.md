@@ -26,7 +26,7 @@ Loot formatting is as follows `<chance/weight>:<loot_type>[:<value>]`
 |Argument| 1st Value Type | 2nd Value Type |  
 |---|---|---|
 | Any | NONE or Level (1-5) |  
-| ELEMENT_TYPE* | ANY or Level (1-5) |  
+| [ELEMENT_TYPE](GearData#element_type) | ANY or Level (1-5) |  
 
 #### Example
 ```yaml
