@@ -2,6 +2,7 @@
 ***
 ## File Configurations ##
    * [Loot](Loot)
+   * [Catalog](Catalog)
 
 ***
 ## Resources ##
