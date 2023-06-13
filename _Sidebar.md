@@ -5,10 +5,10 @@
 
 ***
 ## Resources ##
-   * Permissions (Coming Soon)
+   * [Permissions](Permissions)
    * [Gear Data](GearData)
 
 ***
 ### Other
-   * API (Coming Soon)
+   * [API](API)
    * Expansion Packs (Coming Soon)
