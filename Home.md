@@ -4,6 +4,7 @@ This wiki will help how to set up AmethystGear and the premium Expansion packs!
 
 ## File Configurations ##
    * [Loot](Loot): Learn how the loot table works.
+   * [Catalog](Catalog): Create gear players/mobs can wear/upgrade!
  
 
 ## Resources ##
