@@ -25,4 +25,4 @@ Example
 
 # Gear Types
 
-In the catalog file you will see that each piece of gear is under a certain List. There are 7 Gear Types in total, for more view [Gear Data](Gear Data) for more!
+In the catalog file you will see that each piece of gear is under a certain List. There are 7 Gear Types in total, for more view [Gear Data](GearData) for more!
